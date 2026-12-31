@@ -8,6 +8,7 @@ _Graphs.jl_ provides a number of graph algorithms, including [Cuts](@ref), [Cycl
 
 Several other packages implement additional graph algorithms:
 
+- [GraphCombinations.jl](https://github.com/oameye/GraphCombinations.jl) provides algorithms for graph isomorphism, canonical labeling, automorphism groups, subgraph matching, and the generation of all graphs up to isomorphism.
 - [GraphsColoring.jl](https://github.com/JuliaGraphs/GraphsColoring.jl) provides algorithms for graph coloring, _i.e._, assigning colors to vertices such that no two neighboring vertices have the same color.
 - [GraphsFlows.jl](https://github.com/JuliaGraphs/GraphsFlows.jl) provides algorithms for graph flows.
 - [GraphsMatching.jl](https://github.com/JuliaGraphs/GraphsMatching.jl) provides algorithms for matchings on weighted graphs.
@@ -37,6 +38,18 @@ true
 ```
 
 Here, dispatching via `NautyAlg()` implicitly converts `g` to a _nauty_-compatible format and uses _nauty_ for the isomorphism computation.
+
+Likewise, _GraphCombinations.jl_ provides a pure Julia backend for all isomorphism and subgraph isomorphism functions in `Graphs.Experimental`:
+
+```julia
+julia> using Graphs, GraphCombinations
+
+julia> Graphs.Experimental.has_isomorph(star_graph(5), path_graph(5), GraphCombinationsAlg())
+false
+
+julia> Graphs.Experimental.count_induced_subgraphisomorph(wheel_graph(6), path_graph(3), GraphCombinationsAlg())
+20
+```
 
 ### Functions extended by IGraphs.jl
 
