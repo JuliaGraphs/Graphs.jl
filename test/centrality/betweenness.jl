@@ -37,6 +37,15 @@
     z = @inferred(betweenness_centrality(g3; normalize=false))
     @test z[1] == z[5] == 0.0
 
+    @testset "Unreachable endpoints" begin
+        g = SimpleGraph(3)
+        add_edge!(g, 1, 2)
+        @test betweenness_centrality(g; normalize=false, endpoints=true) == [1.0, 1.0, 0.0]
+
+        d = path_digraph(2)
+        @test betweenness_centrality(d; normalize=false, endpoints=true) == [1.0, 1.0]
+    end
+
     # Weighted Graph tests
     g = GenericGraph(SimpleGraph(Edge.([(1, 2), (2, 3), (2, 5), (3, 4), (4, 5), (5, 6)])))
 

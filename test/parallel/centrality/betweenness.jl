@@ -47,6 +47,15 @@
     @test @inferred(Parallel.betweenness_centrality(s2; parallel=:distributed)) ==
         [0, 0.5, 0]
 
+    g = SimpleGraph(3)
+    add_edge!(g, 1, 2)
+    for mode in (:threads, :distributed)
+        z = Parallel.betweenness_centrality(
+            g; normalize=false, endpoints=true, parallel=mode
+        )
+        @test z == [1.0, 1.0, 0.0]
+    end
+
     g = SimpleGraph(2)
     add_edge!(g, 1, 2)
     z = Graphs.betweenness_centrality(g; normalize=true)

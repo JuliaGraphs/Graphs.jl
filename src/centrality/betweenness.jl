@@ -124,6 +124,7 @@ function _accumulate_endpoints!(
     v1 = collect(Base.OneTo(n_v))
     v2 = state.dists
     S = reverse(state.closest_vertices)
+    filter!(w -> !iszero(σ[w]), S)
     betweenness[si] += length(S) - 1    # 289
 
     for w in S
