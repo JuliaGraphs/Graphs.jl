@@ -40,11 +40,31 @@ Here, dispatching via `NautyAlg()` implicitly converts `g` to a _nauty_-compatib
 
 ### Functions extended by IGraphs.jl
 
+IGraphs.jl provides C-backed implementations for several existing Graphs.jl
+algorithms. Select them by passing `IGraphs.IGraphAlg()`:
+
+```julia
+using Graphs, IGraphs
+
+g = star_graph(5)
+pagerank(g, IGraphs.IGraphAlg())
+IGraphs.IGraph(g) # convert to the native igraph-backed graph type
+```
+
 A list of functions extended by _IGraphs.jl_ can be obtained with
 
 ```@example
 import IGraphs
 IGraphs.igraphalg_methods()
+```
+
+IGraphs.jl also implements algorithms that Graphs.jl does not implement
+natively. Graphs.jl declares `community_leiden` and `modularity_matrix`
+with fallback errors that explain how to use the IGraphs.jl backend:
+
+```julia
+IGraphs.community_leiden(g)
+IGraphs.modularity_matrix(g)
 ```
 
 ### Functions extended by NautyGraphs.jl

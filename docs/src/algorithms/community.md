@@ -26,3 +26,12 @@ Pages = [
 ]
 
 ```
+
+## External implementations
+
+The following algorithms are declared in Graphs.jl for discoverability but are implemented by the optional IGraphs.jl backend:
+
+```@docs
+Graphs.community_leiden
+Graphs.modularity_matrix
+```

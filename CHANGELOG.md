@@ -1,5 +1,8 @@
 # News
 
+## unreleased
+- Declare `community_leiden` and `modularity_matrix` with actionable fallback errors directing users to IGraphs.jl for the external implementations.
+
 We follow SemVer as most of the Julia ecosystem. Below you might see the "breaking" label even for minor version bumps -- we use it a bit more loosely to denote things that are not breaking by SemVer's definition but might cause breakage to people using internal or experimental APIs or undocumented implementation details. 
 
 ## v1.15.0 - 2026-09-07
