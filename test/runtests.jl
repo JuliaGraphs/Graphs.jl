@@ -146,6 +146,7 @@ tests = [
     "vertexcover/random_vertex_cover",
     "trees/prufer",
     "experimental/experimental",
+    "igraphs_stubs",
     "planarity",
 ]
 
