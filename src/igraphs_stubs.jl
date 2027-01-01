@@ -15,9 +15,10 @@ end
 """
     modularity_matrix(g::AbstractGraph; resolution=1.0, weights=nothing)
 
-Calculate the modularity matrix of a graph.
+Calculate the modularity matrix of an undirected graph.
 
-This algorithm is not implemented natively in Graphs.jl. Load `IGraphs.jl`
+This algorithm is not implemented natively in Graphs.jl. The current IGraphs.jl
+backend supports undirected graphs for this function. Load `IGraphs.jl`
 and call `IGraphs.modularity_matrix(g; resolution, weights)`.
 """
 function modularity_matrix(g::AbstractGraph; kwargs...)
