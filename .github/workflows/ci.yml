@@ -47,6 +47,7 @@ jobs:
           fail_ci_if_error: false
   docs:
     name: Documentation
+    if: github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
