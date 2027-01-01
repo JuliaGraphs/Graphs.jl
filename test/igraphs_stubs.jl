@@ -9,6 +9,6 @@
             e
         end
         @test err isa ErrorException
-        @test occursin("IGraphs.jl", sprint(showerror, err))
+        @test err isa ErrorException && occursin("IGraphs.jl", sprint(showerror, err))
     end
 end
