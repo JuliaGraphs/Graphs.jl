@@ -320,6 +320,8 @@ export
 
     # community
     modularity,
+    community_leiden,
+    modularity_matrix,
     core_periphery_deg,
     local_clustering,
     local_clustering_coefficient,
@@ -480,6 +482,7 @@ and tutorials are available at the
 """
 Graphs
 include("interface.jl")
+include("igraphs_stubs.jl")
 include("utils.jl")
 include("frozenvector.jl")
 include("deprecations.jl")
