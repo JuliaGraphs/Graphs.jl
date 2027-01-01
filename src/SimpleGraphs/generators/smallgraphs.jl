@@ -18,7 +18,7 @@ Create a small graph of type `s`. Admissible values for `s` are:
 | :dodecahedral             |   A [Platonic dodecahedral  graph](https://en.wikipedia.org/wiki/Platonic_graph). |
 | :frucht                   |   A [Frucht graph](https://en.wikipedia.org/wiki/Frucht_graph). |
 | :heawood                  |   A [Heawood graph](https://en.wikipedia.org/wiki/Heawood_graph). |
-| :house                    |   A graph mimicing the classic outline of a house. |
+| :house                    |   A graph mimicking the classic outline of a house. |
 | :housex                   |   A house graph, with two edges crossing the bottom square. |
 | :icosahedral              |   A [Platonic icosahedral   graph](https://en.wikipedia.org/wiki/Platonic_graph). |
 | :karate                   |   A social network graph called [Zachary's karate club](https://en.wikipedia.org/wiki/Zachary%27s_karate_club). |

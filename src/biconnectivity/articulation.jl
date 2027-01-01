@@ -2,7 +2,7 @@
     articulation(g)
 
 Compute the [articulation points](https://en.wikipedia.org/wiki/Biconnected_component) (also
-known as cut or seperating vertices) of an undirected graph `g` and return a vector
+known as cut or separating vertices) of an undirected graph `g` and return a vector
 containing all the vertices of `g` that are articulation points.
 
 # Examples

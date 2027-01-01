@@ -269,14 +269,14 @@ function vf2check_feasibility(
         return u_selflooped == v_selflooped
     end
 
-    syntactic_feasability =
+    syntactic_feasibility =
         vf2rule_pred(u, v, state, problemtype) &&
         vf2rule_succ(u, v, state, problemtype) &&
         vf2rule_in(u, v, state, problemtype) &&
         vf2rule_out(u, v, state, problemtype) &&
         vf2rule_new(u, v, state, problemtype) &&
         vf2rule_self_loops(u, v, state, problemtype)
-    syntactic_feasability || return false
+    syntactic_feasibility || return false
 
     if !isnothing(vertex_relation)
         vertex_relation(u, v) || return false

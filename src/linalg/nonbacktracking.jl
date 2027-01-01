@@ -110,7 +110,7 @@ function *(nbt::Nonbacktracking, x::Vector{T}) where {T<:Number}
     return y
 end
 function mul!(C, nbt::Nonbacktracking, B)
-    # computs C = A * B
+    # computes C = A * B
     for i in 1:size(B, 2)
         C[:, i] = nbt * B[:, i]
     end

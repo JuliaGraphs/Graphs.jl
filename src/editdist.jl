@@ -20,7 +20,7 @@ representing vertex operations:
 - `edge_subst_cost::Function=(e1, e2)->0.`
 
 The algorithm will always try to match two edges if it can, so if it is
-preferrable to delete two edges rather than match these, it should be
+preferable to delete two edges rather than match these, it should be
 reflected in the `edge_subst_cost` function.
 
 By default, the algorithm uses constant operation costs. The

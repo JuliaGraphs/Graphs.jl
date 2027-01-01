@@ -1,0 +1,10 @@
+[default.extend-identifiers]
+Stoer = "Stoer"
+ba = "ba"
+distmx_ba = "distmx_ba"
+eit = "eit"
+fille = "fille"
+g_ba = "g_ba"
+indx = "indx"
+knw = "knw"
+pn = "pn"

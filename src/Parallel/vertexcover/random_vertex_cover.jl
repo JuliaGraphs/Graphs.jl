@@ -4,7 +4,7 @@
 Perform [`Graphs.vertex_cover(g, RandomVertexCover())`](@ref) `reps` times in parallel 
 and return the solution with the fewest vertices.
 
-### Optional Arguements
+### Optional Arguments
 - `parallel=:threads`: If `parallel=:distributed` then the multiprocessor implementation is
 used. This implementation is more efficient if `reps` is large.
 """

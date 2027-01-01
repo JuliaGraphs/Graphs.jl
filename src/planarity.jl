@@ -335,7 +335,7 @@ function dfs_testing!(self, v)
             if ei == e1
                 self.lowpt_edge[e] = self.lowpt_edge[ei] #in Brandes this is e <- e1. Corrected in Python source?
             else
-                #add contraints (algo 4)
+                # add constraints (algo 4)
                 if !edge_constraints!(self, ei, e) #half if fails
                     return false
                 end

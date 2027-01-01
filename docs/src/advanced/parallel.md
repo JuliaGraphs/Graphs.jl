@@ -50,7 +50,7 @@ The following is a current list of parallel algorithms:
   - `Parallel.bellman_ford_shortest_paths`
   - `Parallel.dijkstra_shortest_paths`
   - `Parallel.floyd_warshall_shortest_paths`
-  - `Paralell.johnson_shortest_paths`
+  - `Parallel.johnson_shortest_paths`
 
 - Traversal algorithms:
   - `Parallel.bfs`

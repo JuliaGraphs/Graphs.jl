@@ -887,7 +887,7 @@ function isgraphical(degs::AbstractVector{<:Integer})
     # Initialise a sum variable
     cur_sum = zero(UInt64)
     right_deg_sum = zero(UInt64)
-    # Initalise a pointer to track the smallest index with degree greater than r
+    # Initialise a pointer to track the smallest index with degree greater than r
     ptr = n
     # Check if the degree sequence satisfies the Erdös-Gallai condition
     @inbounds for r in 1:(n - 1)
