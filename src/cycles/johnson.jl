@@ -117,7 +117,7 @@ using a DFS algorithm.
 
 * `v`: the vertex considered in this iteration of the DFS
 * `dg`: the digraph from which cycles are computed
-* `visitor`: Informations needed for the cycle computation, contains:
+* `visitor`: Information needed for the cycle computation, contains:
     * `stack`: the stack of parent vertices
     * `blocked`: tells whether a vertex has already been explored or not
     * `blockedmap`: mapping of the blocking / unblocking consequences

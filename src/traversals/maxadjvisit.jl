@@ -42,7 +42,7 @@ assumed to be 1.
     )
     @inbounds for e in edges(g)
         d = distmx[src(e), dst(e)]
-        (d < 0) && throw(DomainError(w, "weigths should be non-negative"))
+        (d < 0) && throw(DomainError(w, "weights should be non-negative"))
         w[src(e), dst(e)] = d
         (d != distmx[dst(e), src(e)]) &&
             throw(ArgumentError("Adjacency / distance matrix must be symmetric"))
@@ -148,7 +148,7 @@ function maximum_adjacency_visit(
     # if the graph only has one vertex, we return the vertex by itself.
     nv(g) > one(U) || return collect(vertices(g))
 
-    # Setting intial count to 0
+    # Setting initial count to 0
     for v in vertices(g)
         pq[v] = zero(T)
     end

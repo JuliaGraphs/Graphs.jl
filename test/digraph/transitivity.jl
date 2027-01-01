@@ -68,7 +68,7 @@
             end
         end
 
-        # transitve reduction should maintain a selfloop only when selflooped==true
+        # transitive reduction should maintain a selfloop only when selflooped==true
         @testset "selfloops reduction" begin
             selfloopgraph = SimpleDiGraph(1)
             add_edge!(selfloopgraph, 1, 1)

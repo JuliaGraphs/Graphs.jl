@@ -298,7 +298,7 @@ small world random graph with `n` vertices, each with expected degree `k`
 (or `k - 1` if `k` is odd). Edges are randomized per the model based on probability `β`.
 
 The algorithm proceeds as follows. First, a perfect 1-lattice is constructed,
-where each vertex has exacly `div(k, 2)` neighbors on each side (i.e., `k` or
+where each vertex has exactly `div(k, 2)` neighbors on each side (i.e., `k` or
 `k - 1` in total). Then the following steps are repeated for a hop length `i` of
 `1` through `div(k, 2)`.
 
@@ -401,7 +401,7 @@ with expected degree `k(1 + β)` (or `(k - 1)(1 + β)` if `k` is odd). Edges are
 randomized per the model based on probability `β`.
 
 The algorithm proceeds as follows. First, a perfect 1-lattice is constructed,
-where each vertex has exacly `div(k, 2)` neighbors on each side (i.e., `k` or
+where each vertex has exactly `div(k, 2)` neighbors on each side (i.e., `k` or
 `k - 1` in total). Then the following steps are repeated for a hop length `i` of
 `1` through `div(k, 2)`.
 

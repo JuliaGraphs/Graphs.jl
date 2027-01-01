@@ -1,4 +1,4 @@
-# TODO this algorithm does not work with abitrary AbstractGraph yet,
+# TODO this algorithm does not work with arbitrary AbstractGraph yet,
 # as it relies on rem_edge! and deepcopy
 
 """

@@ -30,7 +30,7 @@ function pagerank(g::AbstractGraph{U}, α=0.85, n::Integer=100, ϵ=1.0e-6) where
         for v in dangling_nodes
             dangling_sum += x[v]
         end
-        # flow from teleprotation
+        # flow from teleportation
         for v in vertices(g)
             xlast[v] = (1 - α + α * dangling_sum) * (1.0 / N)
         end

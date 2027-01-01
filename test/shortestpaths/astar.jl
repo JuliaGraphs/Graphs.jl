@@ -10,8 +10,8 @@
             @inferred(a_star(g, 1, 4, d2))
         @test isempty(@inferred(a_star(dg, 4, 1)))
     end
-    @testset "GenericGraph and GenricDiGraph with SimpleEdge" for g in
-                                                                  test_generic_graphs(g3),
+    @testset "GenericGraph and GenericDiGraph with SimpleEdge" for g in
+                                                                   test_generic_graphs(g3),
         dg in test_generic_graphs(g4)
 
         zero_heuristic = n -> 0
