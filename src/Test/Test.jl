@@ -56,6 +56,10 @@ function generic_graph(g::Union{SimpleGraph,SimpleDiGraph})
     return is_directed(g) ? GenericDiGraph(g) : GenericGraph(g)
 end
 
+function Graphs.squash(g::Union{GenericGraph,GenericDiGraph}; kwargs...)
+    Graphs.squash(g.g; kwargs...)
+end
+
 function GenericDiGraph(elist::Vector{Graphs.SimpleDiGraphEdge{T}}) where {T<:Integer}
     return GenericDiGraph{T}(SimpleDiGraph(elist))
 end
